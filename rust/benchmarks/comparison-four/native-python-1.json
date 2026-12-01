@@ -1,0 +1,91 @@
+{
+  "backend": "SDL accelerated",
+  "frames": 15183,
+  "seconds": 60.002,
+  "fps": 253.04,
+  "window_size": [
+    1512,
+    949
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "startup_display": 0,
+  "startup_bounds": [
+    0,
+    34,
+    1512,
+    948
+  ],
+  "window_position": [
+    0,
+    0
+  ],
+  "snow": 2.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 4.159,
+    "p95_ms": 5.266,
+    "p99_ms": 5.69,
+    "max_ms": 17.518,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "render": {
+    "median_ms": 3.375,
+    "p95_ms": 4.407,
+    "p99_ms": 4.816,
+    "max_ms": 5.439,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 0.772,
+    "p95_ms": 0.839,
+    "p99_ms": 1.658,
+    "max_ms": 16.244,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "slow_frames": [],
+  "instrumentation": {
+    "fps_limit": null,
+    "vsync": false,
+    "focus_lost_events": 0,
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "pygame": "2.5.8",
+    "sdl_version": [
+      2,
+      32,
+      10
+    ],
+    "original_source_modified": false
+  },
+  "sdl_version": "2.32.10",
+  "language": "python",
+  "mode": "native",
+  "trial": 1,
+  "trace": "native-python-1.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/.venv/bin/python",
+    "-B",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/python_bench.py",
+    "--display-index",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/native-python-1.csv",
+    "--fullscreen",
+    "--benchmark",
+    "60"
+  ],
+  "process_seconds": 61.035330583996256
+}

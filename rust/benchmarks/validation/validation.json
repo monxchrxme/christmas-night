@@ -1,0 +1,59 @@
+{
+  "rust-static": {
+    "sha256": "6e52f5c0cfe6938c0a148ea254f79b83381276597de3def2907410c9a9f07a66",
+    "mean_rgb": [
+      11.55958984375,
+      24.79557861328125,
+      30.745266927083332
+    ]
+  },
+  "rust-dynamic": {
+    "sha256": "9cc6708b83e560ace0e430f30cb8ee8ee51703c2efb13b822605c1be8bd11299",
+    "mean_rgb": [
+      19.46762451171875,
+      32.157705078125,
+      37.19355631510417
+    ]
+  },
+  "c-static": {
+    "sha256": "04ce2d6b3f314b7b9c17fae3b2dbc7d6531e94dd095b13b182fd3f306de65393",
+    "mean_rgb": [
+      11.55958984375,
+      24.79557861328125,
+      30.745266927083332
+    ],
+    "mean_absolute_rgb_difference": 0.0,
+    "different_pixel_percent": 0.0
+  },
+  "c-dynamic": {
+    "sha256": "e20642f297effb4c069f0e90deeb01a81e75da3111782171914f46326724c4f5",
+    "mean_rgb": [
+      19.46762451171875,
+      32.157705078125,
+      37.19355631510417
+    ],
+    "mean_absolute_rgb_difference": 0.0,
+    "different_pixel_percent": 0.0
+  },
+  "go-static": {
+    "sha256": "40598a1d04d8f739d498a4746e38e76b5ffbf76f6b8025183cc6d85efdccffa4",
+    "mean_rgb": [
+      11.55958984375,
+      24.79557861328125,
+      30.745266927083332
+    ],
+    "mean_absolute_rgb_difference": 0.0,
+    "different_pixel_percent": 0.0
+  },
+  "go-dynamic": {
+    "sha256": "e977322671cfb591c9064f6478fdf6b04416734852a7c9475db39b6ce401a41e",
+    "mean_rgb": [
+      19.46762451171875,
+      32.157705078125,
+      37.19355631510417
+    ],
+    "mean_absolute_rgb_difference": 0.0,
+    "different_pixel_percent": 0.0
+  },
+  "python_sources_unchanged": true
+}

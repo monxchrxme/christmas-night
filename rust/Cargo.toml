@@ -1,0 +1,18 @@
+[package]
+name = "winter-night"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Glowing ASCII Christmas scene — independent Rust edition"
+
+[dependencies]
+sdl2 = "0.38"
+fontdue = "0.9"
+png = "0.18"
+serde_json = "1"
+flate2 = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+

@@ -1,0 +1,39 @@
+{
+  "scenario": "60-second native fullscreen stress test; snow=2.5; fireworks=5",
+  "backend": "SDL accelerated",
+  "frames": 3530,
+  "seconds": 60.084,
+  "fps": 58.75,
+  "window_size": [
+    1512,
+    949
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "frame": {
+    "median_ms": 17.005,
+    "p95_ms": 17.682,
+    "p99_ms": 17.877,
+    "max_ms": 40.009,
+    "over_33ms": 2,
+    "over_50ms": 0
+  },
+  "render": {
+    "median_ms": 4.862,
+    "p95_ms": 6.076,
+    "p99_ms": 6.49,
+    "max_ms": 38.797,
+    "over_33ms": 2,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 1.07,
+    "p95_ms": 1.323,
+    "p99_ms": 1.527,
+    "max_ms": 2.374,
+    "over_33ms": 0,
+    "over_50ms": 0
+  }
+}

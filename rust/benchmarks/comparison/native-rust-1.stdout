@@ -1,0 +1,50 @@
+{
+  "backend": "metal",
+  "edition": "rust",
+  "firework_level": 5,
+  "font": "/System/Library/Fonts/Menlo.ttc",
+  "fps": 349.7887091119605,
+  "fps_limit": null,
+  "frame": {
+    "max_ms": 20.083958,
+    "median_ms": 2.8769590000000003,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 3.7565839999999997,
+    "p99_ms": 4.710208
+  },
+  "frames": 20988,
+  "present": {
+    "max_ms": 17.801917,
+    "median_ms": 0.425583,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.49683400000000005,
+    "p99_ms": 2.227667
+  },
+  "render": {
+    "max_ms": 3.719958,
+    "median_ms": 2.443625,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 3.227709,
+    "p99_ms": 3.4940420000000003
+  },
+  "scene_size": [
+    1280,
+    960
+  ],
+  "sdl_version": "2.32.70",
+  "seconds": 60.00193675,
+  "snow": 2.5,
+  "startup_display": 0,
+  "vsync": false,
+  "window_position": [
+    0,
+    33
+  ],
+  "window_size": [
+    1512,
+    949
+  ]
+}

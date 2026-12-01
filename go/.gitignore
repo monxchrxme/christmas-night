@@ -1,0 +1,8 @@
+/.toolchain/
+/.cache/
+/bin/
+/screenshots/
+
+/build/
+/.modcache/
+/.gopath/

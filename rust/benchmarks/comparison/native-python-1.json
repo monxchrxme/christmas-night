@@ -1,0 +1,130 @@
+{
+  "backend": "SDL accelerated",
+  "frames": 15255,
+  "seconds": 60.007,
+  "fps": 254.22,
+  "window_size": [
+    1512,
+    949
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "startup_display": 0,
+  "startup_bounds": [
+    0,
+    34,
+    1512,
+    948
+  ],
+  "window_position": [
+    0,
+    0
+  ],
+  "snow": 2.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 4.125,
+    "p95_ms": 5.303,
+    "p99_ms": 5.705,
+    "max_ms": 53.423,
+    "over_33ms": 1,
+    "over_50ms": 1
+  },
+  "render": {
+    "median_ms": 3.357,
+    "p95_ms": 4.444,
+    "p99_ms": 4.79,
+    "max_ms": 52.254,
+    "over_33ms": 1,
+    "over_50ms": 1
+  },
+  "present": {
+    "median_ms": 0.758,
+    "p95_ms": 0.887,
+    "p99_ms": 1.125,
+    "max_ms": 15.63,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "slow_frames": [
+    {
+      "frame": 14585,
+      "scene_time": 56.636,
+      "frame_ms": 5.279,
+      "render_ms": 27.978,
+      "events_ms": 23.471,
+      "present_ms": 1.098,
+      "events": [
+        "ActiveEvent",
+        "WindowLeave",
+        "ActiveEvent",
+        "WindowFocusLost"
+      ]
+    },
+    {
+      "frame": 14683,
+      "scene_time": 57.212,
+      "frame_ms": 5.286,
+      "render_ms": 52.254,
+      "events_ms": 47.549,
+      "present_ms": 1.148,
+      "events": [
+        "ActiveEvent",
+        "WindowFocusGained",
+        "ActiveEvent",
+        "WindowEnter",
+        "MouseMotion"
+      ]
+    },
+    {
+      "frame": 14684,
+      "scene_time": 57.265,
+      "frame_ms": 53.423,
+      "render_ms": 4.364,
+      "events_ms": 0.041,
+      "present_ms": 0.984,
+      "events": []
+    },
+    {
+      "frame": 14928,
+      "scene_time": 58.456,
+      "frame_ms": 4.887,
+      "render_ms": 31.776,
+      "events_ms": 27.243,
+      "present_ms": 1.162,
+      "events": [
+        "ActiveEvent",
+        "WindowLeave",
+        "ActiveEvent",
+        "WindowFocusLost"
+      ]
+    }
+  ],
+  "language": "python",
+  "mode": "native",
+  "trial": 1,
+  "trace": "native-python-1.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/.venv/bin/python",
+    "-B",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/python_bench.py",
+    "--display-index",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison/native-python-1.csv",
+    "--fullscreen",
+    "--benchmark",
+    "60"
+  ],
+  "process_seconds": 61.00251941700117
+}

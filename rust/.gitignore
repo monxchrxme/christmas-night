@@ -1,0 +1,7 @@
+/target/
+/.toolchain/
+/screenshots/
+
+/.bench-venv/
+/benchmarks/.mpl-cache/
+/benchmarks/__pycache__/

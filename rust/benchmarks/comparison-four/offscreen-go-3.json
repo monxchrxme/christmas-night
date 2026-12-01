@@ -1,0 +1,70 @@
+{
+  "backend": "headless",
+  "edition": "go",
+  "firework_level": 5,
+  "fps": 170.6169853542876,
+  "fps_limit": null,
+  "frame": {
+    "max_ms": 12.76225,
+    "median_ms": 5.89425,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 8.334209,
+    "p99_ms": 8.927166
+  },
+  "frames": 3600,
+  "go_version": "go1.27.4",
+  "present": {
+    "max_ms": 0.0005,
+    "median_ms": 4.2e-05,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.000125,
+    "p99_ms": 0.00025
+  },
+  "render": {
+    "max_ms": 12.761916,
+    "median_ms": 5.894333,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 8.334083000000001,
+    "p99_ms": 8.927
+  },
+  "scene_size": [
+    1280,
+    960
+  ],
+  "sdl_version": "2.32.10",
+  "seconds": 21.099892209,
+  "snow": 2.5,
+  "startup_display": null,
+  "vsync": false,
+  "window_position": null,
+  "window_size": null,
+  "language": "go",
+  "mode": "offscreen",
+  "trial": 3,
+  "trace": "offscreen-go-3.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/go/build/winter-night",
+    "--benchmark-lock",
+    "--display",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/offscreen-go-3.csv",
+    "--headless",
+    "--frames",
+    "3600",
+    "--benchmark",
+    "3600"
+  ],
+  "process_seconds": 21.142190416998346
+}

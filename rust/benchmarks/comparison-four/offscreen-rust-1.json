@@ -1,0 +1,70 @@
+{
+  "backend": "headless",
+  "edition": "rust",
+  "firework_level": 5,
+  "font": "/System/Library/Fonts/Menlo.ttc",
+  "fps": 409.12682001156884,
+  "fps_limit": null,
+  "frame": {
+    "max_ms": 6.1710840000000005,
+    "median_ms": 2.4070419999999997,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 3.373417,
+    "p99_ms": 3.8195419999999998
+  },
+  "frames": 3600,
+  "present": {
+    "max_ms": 0.013125000000000001,
+    "median_ms": 4.2e-05,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.00020800000000000001,
+    "p99_ms": 0.000417
+  },
+  "render": {
+    "max_ms": 6.170542,
+    "median_ms": 2.4068750000000003,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 3.373125,
+    "p99_ms": 3.819417
+  },
+  "scene_size": [
+    1280,
+    960
+  ],
+  "sdl_version": "2.32.10",
+  "seconds": 8.799227584,
+  "snow": 2.5,
+  "startup_display": null,
+  "vsync": false,
+  "window_position": null,
+  "window_size": null,
+  "language": "rust",
+  "mode": "offscreen",
+  "trial": 1,
+  "trace": "offscreen-rust-1.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/target/release/winter-night",
+    "--benchmark-lock",
+    "--display",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/offscreen-rust-1.csv",
+    "--headless",
+    "--frames",
+    "3600",
+    "--benchmark",
+    "3600"
+  ],
+  "process_seconds": 8.848517874997924
+}

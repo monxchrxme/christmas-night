@@ -1,0 +1,70 @@
+{
+  "backend": "headless",
+  "edition": "rust",
+  "firework_level": 5,
+  "font": "/System/Library/Fonts/Menlo.ttc",
+  "fps": 1796.049051296957,
+  "fps_limit": null,
+  "frame": {
+    "max_ms": 0.67475,
+    "median_ms": 0.5058750000000001,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.67475,
+    "p99_ms": 0.67475
+  },
+  "frames": 3,
+  "present": {
+    "max_ms": 0.001,
+    "median_ms": 4.2e-05,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.001,
+    "p99_ms": 0.001
+  },
+  "render": {
+    "max_ms": 0.673167,
+    "median_ms": 0.505792,
+    "over_33ms": 0,
+    "over_50ms": 0,
+    "p95_ms": 0.673167,
+    "p99_ms": 0.673167
+  },
+  "scene_size": [
+    1280,
+    960
+  ],
+  "sdl_version": "2.32.10",
+  "seconds": 0.001670333,
+  "snow": 2.5,
+  "startup_display": null,
+  "vsync": false,
+  "window_position": null,
+  "window_size": null,
+  "language": "rust",
+  "mode": "preflight",
+  "trial": 0,
+  "trace": "preflight-rust-0.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/target/release/winter-night",
+    "--benchmark-lock",
+    "--display",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/preflight-rust-0.csv",
+    "--headless",
+    "--frames",
+    "3",
+    "--benchmark",
+    "3600"
+  ],
+  "process_seconds": 0.03666966600576416
+}

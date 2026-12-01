@@ -1,0 +1,73 @@
+{
+  "edition": "c",
+  "backend": "metal",
+  "fps_limit": null,
+  "vsync": false,
+  "sdl_version": "2.32.10",
+  "seconds": 60.001886,
+  "frames": 18188,
+  "fps": 303.123805142,
+  "scene_size": [
+    1280,
+    960
+  ],
+  "window_size": [
+    1512,
+    949
+  ],
+  "window_position": [
+    0,
+    0
+  ],
+  "startup_display": 0,
+  "snow": 2.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 3.308999992,
+    "p95_ms": 4.294999992,
+    "p99_ms": 4.876999999,
+    "max_ms": 10.822000011,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "render": {
+    "median_ms": 2.888000017,
+    "p95_ms": 3.797000012,
+    "p99_ms": 4.084999993,
+    "max_ms": 4.596999992,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 0.414999988,
+    "p95_ms": 0.490000006,
+    "p99_ms": 2.042000007,
+    "max_ms": 7.470000011,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "language": "c",
+  "mode": "native",
+  "trial": 1,
+  "trace": "native-c-1.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/c/build/winter-night",
+    "--benchmark-lock",
+    "--display",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/native-c-1.csv",
+    "--fullscreen",
+    "--benchmark",
+    "60"
+  ],
+  "process_seconds": 60.92356049999944
+}

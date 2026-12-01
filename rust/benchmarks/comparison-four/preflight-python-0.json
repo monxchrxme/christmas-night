@@ -1,0 +1,88 @@
+{
+  "backend": "software",
+  "frames": 3,
+  "seconds": 0.005,
+  "fps": 606.03,
+  "window_size": [
+    1280,
+    960
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "startup_display": 0,
+  "startup_bounds": null,
+  "window_position": [
+    -128,
+    -96
+  ],
+  "snow": 2.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 1.598,
+    "p95_ms": 1.598,
+    "p99_ms": 1.598,
+    "max_ms": 1.836,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "render": {
+    "median_ms": 1.192,
+    "p95_ms": 1.192,
+    "p99_ms": 1.192,
+    "max_ms": 1.361,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 0.405,
+    "p95_ms": 0.405,
+    "p99_ms": 0.405,
+    "max_ms": 0.473,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "slow_frames": [],
+  "instrumentation": {
+    "fps_limit": null,
+    "vsync": false,
+    "focus_lost_events": 0,
+    "python": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 21.0.0 (clang-2100.0.123.102)]",
+    "pygame": "2.5.8",
+    "sdl_version": [
+      2,
+      32,
+      10
+    ],
+    "original_source_modified": false
+  },
+  "sdl_version": "2.32.10",
+  "language": "python",
+  "mode": "preflight",
+  "trial": 0,
+  "trace": "preflight-python-0.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/.venv/bin/python",
+    "-B",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/python_bench.py",
+    "--display-index",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison-four/preflight-python-0.csv",
+    "--headless",
+    "--frames",
+    "3",
+    "--benchmark",
+    "3600"
+  ],
+  "process_seconds": 0.227960082993377
+}

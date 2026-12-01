@@ -1,0 +1,21 @@
+{
+  "toolchains": {
+    "rust": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "c": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "go": "go version go1.27.4 darwin/arm64"
+  },
+  "binaries": {
+    "rust": {
+      "sha256": "273ca244ee285bbc0cbbaaf7b0739af5bd6f673e2f804a7b536700f05a5b9b07",
+      "bytes": 939824
+    },
+    "c": {
+      "sha256": "888fa0d8e9c7045c85f7f891e8d77bc08b810367477b8dfd2e3bbd660ac95e45",
+      "bytes": 75072
+    },
+    "go": {
+      "sha256": "792e39271f5e2e18ab3532d6b0b019adb8bd2083037f88f511570657b0fc19b5",
+      "bytes": 5053426
+    }
+  }
+}

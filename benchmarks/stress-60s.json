@@ -1,0 +1,67 @@
+{
+  "scenario": "60-second native fullscreen run; starts at snow=2.5, fireworks=5; keyboard controls used during run",
+  "backend": "SDL accelerated",
+  "frames": 3530,
+  "seconds": 60.077,
+  "fps": 58.76,
+  "window_size": [
+    1512,
+    949
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "initial_snow": 2.5,
+  "final_snow": 1.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 16.949,
+    "p95_ms": 17.698,
+    "p99_ms": 17.881,
+    "max_ms": 78.054,
+    "over_33ms": 5,
+    "over_50ms": 2
+  },
+  "render": {
+    "median_ms": 4.858,
+    "p95_ms": 6.352,
+    "p99_ms": 6.932,
+    "max_ms": 40.32,
+    "over_33ms": 2,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 1.056,
+    "p95_ms": 1.257,
+    "p99_ms": 1.497,
+    "max_ms": 75.819,
+    "over_33ms": 2,
+    "over_50ms": 2
+  },
+  "slow_events": [
+    {
+      "frame": 424,
+      "events_ms": 37.292,
+      "render_ms": 40.32
+    },
+    {
+      "frame": 1061,
+      "events": [
+        "ActiveEvent",
+        "WindowFocusGained",
+        "MouseMotion"
+      ],
+      "events_ms": 30.076,
+      "render_ms": 34.807
+    },
+    {
+      "frame": 1104,
+      "events": [
+        "KeyDown"
+      ],
+      "events_ms": 28.401,
+      "render_ms": 33.127
+    }
+  ]
+}

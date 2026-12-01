@@ -1,0 +1,74 @@
+{
+  "backend": "software",
+  "frames": 3600,
+  "seconds": 12.788,
+  "fps": 281.51,
+  "window_size": [
+    1280,
+    960
+  ],
+  "scene_size": [
+    1280,
+    960
+  ],
+  "startup_display": 0,
+  "startup_bounds": null,
+  "window_position": [
+    -128,
+    -96
+  ],
+  "snow": 2.5,
+  "firework_level": 5,
+  "frame": {
+    "median_ms": 3.634,
+    "p95_ms": 4.82,
+    "p99_ms": 5.241,
+    "max_ms": 6.339,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "render": {
+    "median_ms": 3.241,
+    "p95_ms": 4.419,
+    "p99_ms": 4.844,
+    "max_ms": 5.85,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "present": {
+    "median_ms": 0.39,
+    "p95_ms": 0.419,
+    "p99_ms": 0.434,
+    "max_ms": 0.641,
+    "over_33ms": 0,
+    "over_50ms": 0
+  },
+  "slow_frames": [],
+  "language": "python",
+  "mode": "offscreen",
+  "trial": 1,
+  "trace": "offscreen-python-1.csv",
+  "command": [
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/.venv/bin/python",
+    "-B",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/python_bench.py",
+    "--display-index",
+    "0",
+    "--size",
+    "1280x960",
+    "--snow",
+    "2.5",
+    "--fireworks",
+    "5",
+    "--seed",
+    "12",
+    "--trace",
+    "/Users/lps/Files/Programming/Pet-Projects/christmas/rust/benchmarks/comparison/offscreen-python-1.csv",
+    "--headless",
+    "--frames",
+    "3600",
+    "--benchmark",
+    "3600"
+  ],
+  "process_seconds": 12.993363250003313
+}
